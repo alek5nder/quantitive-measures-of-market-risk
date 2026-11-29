@@ -1,0 +1,29 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & tools
+.idea/
+.vscode/
+anaconda_projects/
+
+# R
+.Rhistory
+.RData
+
+# OS & archives
+.DS_Store
+Thumbs.db
+*.rar
+*.zip
+
+# Local archive (exports, drafts, unrelated files)
+_local_archive/
